@@ -1,0 +1,13 @@
+{
+  "entry": "pied",
+  "description": "creux-carre-vis",
+  "params": {
+    "inside": "hollow",
+    "shape": "square",
+    "top": 40,
+    "bottom": 32,
+    "height": 25,
+    "screw_d": 5
+  },
+  "expect": {}
+}

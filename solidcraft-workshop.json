@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "pieds",
+  "name": "Pieds / Feet",
+  "kind": "plugin",
+  "version": "1.2.0",
+  "licence": "MIT",
+  "min_app_version": "0.51.0",
+  "summary": "Furniture and device feet, round or square, straight or tapered, solid or hollow, held by a screw or a nut.",
+  "description": "README.md",
+  "category": "home",
+  "tags": [
+    "feet",
+    "furniture",
+    "leg",
+    "pad",
+    "hollow",
+    "3d-printing",
+    "parametric"
+  ],
+  "permissions": [
+    "commands:browser",
+    "commands:component",
+    "commands:document",
+    "commands:occurrence",
+    "commands:plugin",
+    "commands:solid",
+    "commands:timeline"
+  ],
+  "files": [
+    {
+      "asset": "pieds-1.2.0.zip",
+      "role": "package"
+    },
+    {
+      "path": "images/couverture.png",
+      "role": "image"
+    }
+  ]
+}

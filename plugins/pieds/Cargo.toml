@@ -1,0 +1,24 @@
+[package]
+name = "pieds"
+version = "1.2.0"
+edition.workspace = true
+license.workspace = true
+description = "Pieds / Feet, un plugin SolidCraft : pieds de meuble ou d appareil à imprimer"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[[example]]
+name = "pieds-manifest"
+path = "examples/manifest.rs"
+
+[dependencies]
+omicore.workspace = true
+serde_json.workspace = true
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+wit-bindgen.workspace = true
+
+[dev-dependencies]
+omicore = { workspace = true, features = ["fake"] }

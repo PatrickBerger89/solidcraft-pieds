@@ -1,0 +1,13 @@
+{
+  "entry": "pied",
+  "description": "droit-carre-creux-ecrou",
+  "params": {
+    "profile": "straight",
+    "shape": "square",
+    "width": 36,
+    "height": 30,
+    "inside": "hollow",
+    "fix": "nut"
+  },
+  "expect": {}
+}

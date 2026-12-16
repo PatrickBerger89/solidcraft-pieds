@@ -1,0 +1,12 @@
+{
+  "entry": "pied",
+  "description": "aucune-patin",
+  "params": {
+    "fix": "none",
+    "pad": true,
+    "top": 40,
+    "bottom": 40,
+    "height": 12
+  },
+  "expect": {}
+}

@@ -1,0 +1,14 @@
+{
+  "entry": "pied",
+  "description": "creux-carre-ecrou",
+  "params": {
+    "inside": "hollow",
+    "shape": "square",
+    "top": 30,
+    "bottom": 40,
+    "height": 30,
+    "fix": "nut",
+    "thread": "M6"
+  },
+  "expect": {}
+}

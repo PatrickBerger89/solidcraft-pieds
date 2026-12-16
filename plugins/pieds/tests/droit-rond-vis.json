@@ -1,0 +1,10 @@
+{
+  "entry": "pied",
+  "description": "droit-rond-vis",
+  "params": {
+    "profile": "straight",
+    "width": 24,
+    "height": 15
+  },
+  "expect": {}
+}

@@ -1,0 +1,10 @@
+{
+  "entry": "pied",
+  "description": "anglais-ecrou",
+  "params": {
+    "lang": "en",
+    "fix_en": "nut",
+    "thread_en": "M8"
+  },
+  "expect": {}
+}

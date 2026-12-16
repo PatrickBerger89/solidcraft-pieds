@@ -1,0 +1,8 @@
+{
+  "entry": "pied",
+  "description": "creux-defaut",
+  "params": {
+    "inside": "hollow"
+  },
+  "expect": {}
+}

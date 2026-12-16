@@ -1,0 +1,13 @@
+{
+  "entry": "pied",
+  "description": "creux-aucune",
+  "params": {
+    "inside": "hollow",
+    "fix": "none",
+    "height": 40,
+    "top": 45,
+    "bottom": 34,
+    "wall": 2.5
+  },
+  "expect": {}
+}

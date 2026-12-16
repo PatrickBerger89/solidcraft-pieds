@@ -1,0 +1,10 @@
+{
+  "entry": "pied",
+  "description": "vis-patin",
+  "params": {
+    "pad": true,
+    "shape": "square",
+    "height": 15
+  },
+  "expect": {}
+}
