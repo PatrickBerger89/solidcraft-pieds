@@ -3,7 +3,7 @@
   "id": "pieds",
   "name": "Pieds / Feet",
   "kind": "plugin",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "licence": "MIT",
   "min_app_version": "0.51.0",
   "summary": "Furniture and device feet, round or square, straight or tapered, solid or hollow, held by a screw or a nut.",
@@ -29,7 +29,7 @@
   ],
   "files": [
     {
-      "asset": "pieds-1.2.0.zip",
+      "asset": "pieds-1.2.1.zip",
       "role": "package"
     },
     {
